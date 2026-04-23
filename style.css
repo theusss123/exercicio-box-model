@@ -1,0 +1,18 @@
+/*reset básico*/
+*{
+    box-sizing: border-box; /*SERVE PARA ATIVAR O MODELO DE CAIXA DENTRO SO MEU SITE, ASSIM EU CONSIGO DEFINIR : MARGIN, BORDER E PADDING */
+    padding: 0%;
+    margin: 0%; 
+}
+
+div{
+    display: inline-block;
+    background-color: red; /*MUDA A COR DO FUNDO*/
+    width: 400px;
+    height: 300px;
+    margin-top: 50px;
+    border-radius: 20px;
+    border: solid 10px blue;
+    padding: 20px;
+    text-align: center;
+}
